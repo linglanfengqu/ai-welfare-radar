@@ -94,18 +94,6 @@ window.DATA = {
       "url": "https://cloud.tencent.com/product/hunyuan"
     },
     {
-      "vendor": "百度千帆",
-      "color": "#2932e1",
-      "title": "新客模型体验金",
-      "desc": "每个模型 100 万 Tokens 免费额度，ERNIE 系列与开源模型均可体验",
-      "amount": "100 万",
-      "unit": "× 每模型",
-      "type": "signup",
-      "value": 100,
-      "end": "2026-10-31",
-      "url": "https://cloud.baidu.com/product/qianfan"
-    },
-    {
       "vendor": "Google Gemini",
       "color": "#1a73e8",
       "title": "API 免费层",
@@ -383,19 +371,6 @@ window.DATA = {
       "url": "https://cursor.com",
       "end": null,
       "forever": true
-    },
-    {
-      "name": "Trae IDE 旗舰模型免费",
-      "vendor": "字节跳动",
-      "cat": "promo",
-      "region": "cn",
-      "desc": "IDE 内活动期免费用旗舰模型",
-      "limits": "活动期额度动态调整，可能有次数上限",
-      "card": false,
-      "cardNote": "",
-      "comment": "活动期内的编程白嫖大额窗口",
-      "url": "https://www.trae.ai",
-      "end": "2026-10-31"
     },
     {
       "name": "Cursor Pro 试用",
@@ -697,5 +672,5 @@ window.DATA = {
       "url": "https://openai.com"
     }
   ],
-  "checkedAt": "2026-11-30"
+  "checkedAt": "2026-12-01"
 };
