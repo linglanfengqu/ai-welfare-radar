@@ -70,18 +70,6 @@ window.DATA = {
       "url": "https://www.volcengine.com/product/ark"
     },
     {
-      "vendor": "火山方舟",
-      "color": "#3b82f6",
-      "title": "新模型体验额度",
-      "desc": "每个模型免费 50 万 tokens 体验金，安心体验模式下不计费",
-      "amount": "50 万",
-      "unit": "× 每模型",
-      "type": "signup",
-      "value": 300,
-      "end": "2026-11-15",
-      "url": "https://www.volcengine.com/product/ark"
-    },
-    {
       "vendor": "腾讯云混元",
       "color": "#0052d9",
       "title": "新客体验金",
@@ -672,5 +660,5 @@ window.DATA = {
       "url": "https://openai.com"
     }
   ],
-  "checkedAt": "2026-12-15"
+  "checkedAt": "2026-12-16"
 };
