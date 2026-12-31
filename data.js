@@ -45,18 +45,6 @@ window.DATA = {
       "url": "https://siliconflow.cn"
     },
     {
-      "vendor": "阿里云百炼",
-      "color": "#ff6a00",
-      "title": "新客全家桶",
-      "desc": "新用户每个模型 100 万 Tokens，覆盖 Qwen / DeepSeek / Kimi 等 100+ 模型",
-      "amount": "100 万",
-      "unit": "× 每模型",
-      "type": "signup",
-      "value": 800,
-      "end": "2026-11-30",
-      "url": "https://bailian.console.aliyun.com"
-    },
-    {
       "vendor": "火山方舟",
       "color": "#3b82f6",
       "title": "协作奖励计划",
@@ -660,5 +648,5 @@ window.DATA = {
       "url": "https://openai.com"
     }
   ],
-  "checkedAt": "2026-12-30"
+  "checkedAt": "2026-12-31"
 };
